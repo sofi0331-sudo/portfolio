@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #050505;
+    color: #eeeeee;
+    line-height: 1.8;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: rgba(0, 0, 0, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 7px;
+    color: #fff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 35px;
+}
+
+nav ul li a {
+    color: #bbb;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff0055;
+}
+
+header {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1514525253361-b83f859b73c0?q=80&w=1920') no-repeat center center/cover;
+}
+
+header h1 {
+    font-size: clamp(50px, 10vw, 100px);
+    letter-spacing: 15px;
+}
+
+section {
+    padding: 100px 10%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 60px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 350px;
+}
+
+.about-image img {
+    width: 100%;
+    filter: grayscale(100%);
+    transition: 0.6s;
+    border: 1px solid #222;
+}
+
+.about-image img:hover {
+    filter: grayscale(0%);
+}
+
+.albums-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.album-item {
+    background: #111;
+    padding: 30px;
+    border-left: 3px solid #ff0055;
+}
+
+.album-year {
+    color: #ff0055;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.dark-bg {
+    background: #0f0f0f;
+    max-width: 100%;
+}
+
+.cinema-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.movie-card {
+    background: #151515;
+    padding: 35px;
+    border: 1px solid #222;
+}
+
+#charity {
+    text-align: center;
+    color: #888;
+}
+
+footer {
+    text-align: center;
+    padding: 60px;
+    background: #000;
+    font-size: 13px;
+}
